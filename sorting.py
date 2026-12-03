@@ -13,8 +13,10 @@ def quicksort(arr):
 import time
 n=int(input('Enter number of elements: '))
 arr=[0]*n
+min_val=int(input("Enter minimum value: "))
+max_val=int(input("Enter maximum value: "))
 for i in range(n):
-    arr[i]=randint(-100,100)
+    arr[i]=randint(min_val,max_val)
 print(*arr)
 print("Array")
 arr_copy=arr.copy()
